@@ -4,10 +4,10 @@
 ## 1. Project description
 
 **What it does.** It fetches data about AI models from public APIs, validates it (Pydantic), cleans it (pandas),
-stores it in SQLite and CSV, and lets you train a separate regression model for each prediction target in a
+stores it in SQLite and CSV, and lets you train a separate   regression model for each prediction target in a
 Streamlit app.      It builds on the ETL backend of Project 1 (AI Model Ecosystem).
 
-**Datasets and prediction targets.** 11 datasets feed 12 tasks in four categories.
+**Datasets and prediction targets.**   11 datasets feed 12 tasks in four categories.
 
 | Category | Datasets refreshed by one fetch | Prediction targets |
 |---|---|---|
