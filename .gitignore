@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Secrets and local settings
+.env
+.streamlit/secrets.toml
+
+# Local databases and derived data
+*.db
+data/processed/*
+!data/processed/.gitkeep
+data/raw/*
+!data/raw/llm_catalog/
+!data/raw/llm_catalog/*
+
+# Trained model artifacts and generated reports
+models/*/model.joblib
+models/*/metadata.json
+reports/*
+
+# OS files
+.DS_Store
