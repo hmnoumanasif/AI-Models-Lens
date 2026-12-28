@@ -149,3 +149,9 @@ The cloud file system is temporary, so data and trained models can be lost on re
 - Name-based features are simple rules, not verified technical specifications.
 - Training takes roughly 1 to 3 minutes per task and blocks the app while it runs.
 - A prediction is an estimate, not an official benchmark result.
+
+## Contributors
+
+- Muhammad Nouman Asif (@hmnoumanasif)
+- Muhammad Nabeel Sohail (@muhammadnabeel-ai)
+- Muhammad Sami Ullah (@su9447988-byte)
