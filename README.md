@@ -1,5 +1,5 @@
 # AI Model Lens
-**A Machine Learning project on top of an ETL pipeline** (Project 2: scikit-learn)
+**A Machine Learning project on top of an ETL pipeline**   (Project 2: scikit-learn)
 
 ## 1. Project description
 
@@ -9,7 +9,8 @@ Streamlit app.      It builds on the ETL backend of Project 1 (AI Model Ecosyste
 
 **Datasets and prediction targets.**   11 datasets feed 12 tasks in four categories.
 
-| Category | Datasets refreshed by one fetch | Prediction targets |
+| Category | Datasets   refreshed by one fetch | Prediction targets |   
+
 |---|---|---|
 | Language | `llm_catalog`, `llm_benchmarks` | Intelligence Index |
 | Image | `image_t2i`, `image_edit` | Arena Elo (one task each) |
