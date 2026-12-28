@@ -5,7 +5,7 @@
 
 **What it does.** It fetches data about AI models from public APIs, validates it (Pydantic), cleans it (pandas),
 stores it in SQLite and CSV, and lets you train a separate regression model for each prediction target in a
-Streamlit app.   It builds on the ETL backend of Project 1 (AI Model Ecosystem).
+Streamlit app.      It builds on the ETL backend of Project 1 (AI Model Ecosystem).
 
 **Datasets and prediction targets.** 11 datasets feed 12 tasks in four categories.
 
@@ -18,7 +18,7 @@ Streamlit app.   It builds on the ETL backend of Project 1 (AI Model Ecosystem).
 
 `llm_catalog` comes from OpenRouter. All other datasets come from Artificial Analysis and need an API key.
 
-**Where the data is loaded.** SQLite (`data/ai_intelligence.db`), cleaned CSV files in `data/processed/`, raw JSON of
+**Where the data is loaded.**   SQLite (`data/ai_intelligence.db`), cleaned CSV files in `data/processed/`, raw JSON of
 live downloads in `data/raw/<dataset>/`, and trained models in `models/<task>/`.
 
 **Machine Learning we perform.**
