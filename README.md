@@ -5,7 +5,7 @@
 
 **What it does.** It fetches data about AI models from public APIs, validates it (Pydantic), cleans it (pandas),
 stores it in SQLite and CSV, and lets you train a separate regression model for each prediction target in a
-Streamlit app. It builds on the ETL backend of Project 1 (AI Model Ecosystem).
+Streamlit app.   It builds on the ETL backend of Project 1 (AI Model Ecosystem).
 
 **Datasets and prediction targets.** 11 datasets feed 12 tasks in four categories.
 
@@ -24,7 +24,7 @@ live downloads in `data/raw/<dataset>/`, and trained models in `models/<task>/`.
 **Machine Learning we perform.**
 - Models compared: Ridge, Random Forest and Gradient Boosting, chosen by `GridSearchCV`.
 - Language: predicts the Intelligence Index from creator, input and output price, pricing status, speed, time to first
-  token and cost per task. The OpenRouter and benchmark model IDs do not match, so the two tables are **not joined**.
+  token and cost per task.   The OpenRouter and benchmark model IDs do not match, so the two tables are **not joined**.
 - Image / Video / Speech: predicts from the creator plus features read from the model name (a tier such as Mini or
   Pro, and keyword flags such as `audio`, `realtime`, `hd`).
 - Each task is checked against a median baseline. Unreliable tasks show no prediction.
